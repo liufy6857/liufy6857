@@ -19,6 +19,7 @@
 ![Visitors](https://komarev.com/ghpvc/?username=liufy6857&label=👁️+PROFILE+VIEWS&color=bd93f9&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/liufy6857?label=FOLLOWERS&style=for-the-badge&color=ff79c6&logo=github)
 ![Stars](https://img.shields.io/github/stars/liufy6857?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=for-the-badge&color=8be9fd&logo=github)
+[![Tech Notes](https://img.shields.io/badge/Omom_Tech_Notes-blog.omom.cc-bd93f9?style=for-the-badge&logo=hugo&logoColor=white)](https://blog.omom.cc)
 
 </div>
 
